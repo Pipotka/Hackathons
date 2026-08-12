@@ -1,6 +1,8 @@
 # Hackathons
 ## Kodik Launchpad
+![Изображение сертификата](./images/Abdulgadzhiev_Nasrudin_short_list.png)
 
-[Сертифкат](Abdulgadzhiev_Nasrudin_short_list.pdf)
+[Сертифкат](./docs/Abdulgadzhiev_Nasrudin_short_list.pdf)
 
-[ОС по проекту](Kodik_LaunchPad_45_Plagin_CodeQuest.pdf)
+[ОС по проекту](./docs/Kodik_LaunchPad_45_Plagin_CodeQuest.pdf)
+
